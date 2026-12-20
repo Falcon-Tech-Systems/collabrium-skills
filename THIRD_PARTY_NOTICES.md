@@ -3,8 +3,9 @@
 Every skill in `skills/` was written by someone else and is redistributed here under its own open-source license.
 The license text that governs a skill is the `LICENSE` or `LICENSE.txt` file inside that skill's folder; the skill's
 `SOURCE.md` names its upstream repository, the exact commit it was copied from, its authors, and every change made
-here. Upstream copyright notices are kept unchanged. None of the upstream repositories ships a `NOTICE` file for the
-imported folders (checked at the commits below), so there are no Apache-2.0 NOTICE texts to carry.
+here. Upstream copyright notices are kept unchanged. None of the upstream repositories ships an Apache-2.0 `NOTICE` file
+for the imported folders (checked at the commits below), except that `pbakaus/impeccable` has a third-party notices file
+(`NOTICE.md`), which is carried in `skills/impeccable/`.
 
 The repository's own files outside `skills/` (README, CONTRIBUTING, this file, skills.json) are covered by the
 top-level `LICENSE` (MIT, Falcon Tech Systems).
@@ -145,3 +146,14 @@ top-level `LICENSE` (MIT, Falcon Tech Systems).
 | Skill here | Upstream path | License | Changes |
 |---|---|---|---|
 | `prompt-optimizer` | `skills/prompt-optimizer` | Apache-2.0 | added LICENSE: a copy of the upstream repository's top-level LICENSE; frontmatter `license: Apache-2.0 (full text in LICENSE)` added (upstream SKILL.md had no license field) |
+
+## pbakaus/impeccable
+
+- Repository: https://github.com/pbakaus/impeccable
+- Commit: `46fe6de8d5e75961bf8c950f2b6126ca9044c7a6`
+- Authors / copyright: Paul Bakaus and contributors (Copyright 2025 Paul Bakaus)
+- License: Apache-2.0
+
+| Skill here | Upstream path | License | Changes |
+|---|---|---|---|
+| `impeccable` | `.agents/skills/impeccable` | Apache-2.0 | added LICENSE (a copy of the upstream repository's top-level LICENSE) and NOTICE.md (a copy of upstream's NOTICE.md); frontmatter `license: Apache-2.0 (full text in LICENSE)` added (upstream SKILL.md had no license field). Carries scripts, by the owner's explicit exception to CONTRIBUTING step 2: a launcher that downloads a checksum-verified engine binary from github.com, and bundled browser scripts (see its SOURCE.md) |

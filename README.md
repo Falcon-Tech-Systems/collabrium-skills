@@ -155,6 +155,7 @@ The full index, with source commit and authors, is in [skills.json](skills.json)
 | Skill | What it does | License | Source |
 |---|---|---|---|
 | [`frontend-design`](skills/frontend-design/) | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making c… | Apache-2.0 | [anthropics/skills](https://github.com/anthropics/skills) |
+| [`impeccable`](skills/impeccable/) | Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites,… | Apache-2.0 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
 | [`theme-factory`](skills/theme-factory/) | Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/f… | Apache-2.0 | [anthropics/skills](https://github.com/anthropics/skills) |
 
 ### Coding and review
